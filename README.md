@@ -124,5 +124,5 @@ yet, because it needs the physical devices:
 
 ## License
 
-MIT for the upstream `idevice` code and the code derived from it —
+Apache-2.0 for this project's own modifications; MIT for the upstream `idevice` code and code derived from it —
 see `LICENSE` and `NOTICE.md`.
