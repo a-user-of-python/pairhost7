@@ -3,7 +3,7 @@
 PairHost7 is built on the `idevice` Rust library by Jackson Coxson:
 
 - Project: https://github.com/jkcoxson/idevice
-- License: MIT (see `LICENSE`, which reproduces the upstream license text)
+- License: MIT (upstream text reproduced at the end of `LICENSE`; this project's own modifications are Apache-2.0)
 - Pinned revision used here:
   `89702099f4d7552f704f93b4526756abda319ceb`
 
